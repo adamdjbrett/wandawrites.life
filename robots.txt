@@ -1,4 +1,0 @@
-User-Agent: *
-Disallow: /cgi-bin
-
-Sitemap: http://davidbrett.im/sitemap.xml

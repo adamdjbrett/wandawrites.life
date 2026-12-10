@@ -1,7 +1,8 @@
 ---
 title: Refreshing Words
-layout: home.njk
+layout: page.njk
 excerpt: Words by Wanda Cato Brett
+feature_image: /assets/images/uploads/thought-catalog-505eectW54k-unsplash.webp
 ---
 
 _"Words Create Worlds." ~ Rabbi Abraham Joshua Heschel_

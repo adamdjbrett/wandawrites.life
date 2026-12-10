@@ -1,4 +1,4 @@
-name: Deploy Eleventy to XMIT
+name: Deploy to XMIT
 
 on:
   push:
@@ -36,7 +36,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build Eleventy site
+      - name: Build site
         run: npm run build
 
       - name: Verify build output
@@ -75,13 +75,3 @@ jobs:
           echo "Deployment finished for $XMIT_SITE";
           echo "Visit: $XMIT_URL";
           echo "[$XMIT_URL]($XMIT_URL)" >> "$GITHUB_STEP_SUMMARY"
-
-    # Uncomment below for an alternative raw API upload if you have endpoint details
-    # steps:
-    #   - name: Deploy via API (curl)
-    #     run: |
-    #       tar -czf site.tar.gz -C _site .
-    #       curl -f -X POST \
-    #         -H "Authorization: Bearer $XMIT_KEY" \
-    #         -F "bundle=@site.tar.gz" \
-    #         https://api.xmit.example/deploy?site=$XMIT_SITE

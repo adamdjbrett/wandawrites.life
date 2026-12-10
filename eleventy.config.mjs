@@ -50,19 +50,13 @@ export default function (eleventyConfig) {
     return formatUtcDate(date, "yyyy-LL-dd");
   });
 
-  eleventyConfig.addPassthroughCopy({ "public/assets": "assets" });
-  eleventyConfig.addPassthroughCopy({ "content/feed/pretty-atom-feed.xsl": "feed/pretty-atom-feed.xsl" });
-  eleventyConfig.addPassthroughCopy("CNAME");
-  eleventyConfig.addPassthroughCopy("robots.txt");
-  eleventyConfig.addPassthroughCopy("yandex_0ee9b58dd76ce30e.html");
+  eleventyConfig.addPassthroughCopy({
+    "src/public": ".",
+    "src/public/assets/images/favicons/favicon.ico": "favicon.ico"
+  });
 
   return {
-    dir: {
-      input: "content",
-      includes: "_includes",
-      data: "_data",
-      output: "_site"
-    },
+    dir: { input: "src" },
     templateFormats: ["md", "njk", "liquid", "11ty.js"],
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk"

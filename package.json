@@ -1,16 +1,16 @@
 {
   "name": "wandawrites-life",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=24"
   },
   "scripts": {
-    "build": "npx @11ty/eleventy",
-    "start": "npx @11ty/eleventy --serve --quiet"
+    "build": "buildawesome",
+    "start": "buildawesome --serve --quiet"
   },
   "dependencies": {
-    "@11ty/eleventy": "4.0.0-alpha.10"
+    "@awesome.me/buildawesome": "4.0.0-alpha.12"
   }
 }

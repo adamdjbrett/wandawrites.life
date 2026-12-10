@@ -1,21 +1,21 @@
 ---
 layout: html.njk
 ---
-
+{% set isHome = page.url == "/" %}
 {% if feature_image %}
 <div class="hero">
   <img src="{{ feature_image }}" class="hero-background" alt="" width="1920" height="400" fetchpriority="high" loading="eager" decoding="async" />
   {% if title %}
   <div class="hero-body">
     <center-layout gutters="s-1">
-      <p class="hero-tagline">{{ title }}</p>
+      <p class="hero-tagline">{{ site.description if isHome else title }}</p>
     </center-layout>
   </div>
   {% endif %}
 </div>
 {% endif %}
 
-<main class="siteMain">
+<main class="siteMain"{% if isHome %} id="home"{% endif %}>
   <center-layout space="s0" gutters="s-1" class="flow">
     <article class="flow">
       {% if title %}<h1>{{ title }}</h1>{% endif %}

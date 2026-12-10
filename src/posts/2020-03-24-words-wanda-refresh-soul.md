@@ -9,7 +9,7 @@ God is always with us! As COVID-19 changes the world around us every day, I want
 
 Pastor Ronda and I were talking this week and we want to provide options for women to receive spiritual help and hope as we navigate our way through this crisis together.
 
-Although our “in person” Village View Ladies Bible Study groups have been temporarily postponed (due to the CDC precautions) I have good news! Lifeway Women is making ten of their video Bible Studies available at Lifewaywomen.com free of charge from now until June 18, 2020\. You may connect with [these powerful Bible Study videos here](https://lifewaywomen.com/2020/03/20/free-online-bible-studies-and-5-ebooks-to-stay-in-the-word/).
+Although our “in person” Village View Ladies Bible Study groups have been temporarily postponed (due to the CDC precautions) I have good news! Lifeway Women is making ten of their video Bible Studies available at Lifewaywomen.com free of charge from now until June 18, 2020\. You may connect with [these powerful Bible Study videos here](https://women.lifeway.com/2020/03/20/free-online-bible-studies-and-5-ebooks-to-stay-in-the-word/).
 
 When you click on this link, choose a study that interests you to access all the video teachings free of charge. You may want to use the Bible Study book that goes along with the study, it is available for purchase as an eBook for only $5.00. 
 
@@ -33,7 +33,7 @@ Wanda Brett
 
 Director Women’s Ministry
 Refresh  
-[Village View Community Church](https://www.villageviewchurch.com/)    
+[Village View Community Church](https://villageviewchurch.com/)    
 
 
 `Image by Peter H from Pixabay `
