@@ -8,7 +8,8 @@
   },
   "scripts": {
     "build": "buildawesome",
-    "start": "buildawesome --serve --quiet"
+    "start": "npm run dev",
+    "dev": "buildawesome --quiet --serve --port=8080"
   },
   "dependencies": {
     "@awesome.me/buildawesome": "4.0.0-alpha.12"
